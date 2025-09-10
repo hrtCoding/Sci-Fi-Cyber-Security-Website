@@ -1,0 +1,384 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberExpart | Professional Cybersecurity Services</title>
+  <!-- Custom styles--->
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="shortcut icon" type="image/x-icon" href="src/img/favicon.png">
+  <link href="../css2?family=Courier+Prime:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Icon -->
+  <link rel="stylesheet" href="../ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body class="bg-hacker-dark font-code text-hacker-green relative crt-lines">
+  <!-- Navbar -->
+  <header x-data="{ open: false }" class="border-b border-hacker-green/50 sticky top-0 bg-hacker-dark/90 backdrop-blur-sm z-50">
+    <div class="max-w-7xl mx-auto uajskeiolksb py-4">
+      <div class="flex vlaoethsnkma layhetgsjdcb">
+        <div class="flex layhetgsjdcb">
+          <a href="index.html" class="text-xl md:text-2xl font-bold">
+            <span class="glitch" data-text="CyberShield">CyberExpart</span>
+          </a>
+        </div>
+        
+        <!-- Desktop Menu -->
+        <nav class="hidden lg:flex gap-8">
+          <a href="about.html" class="hover:text-white transition-colors duration-300 uppercase tracking-widest text-sm">&lt;About/&gt;</a>
+          <a href="services.html" class="hover:text-white transition-colors duration-300 uppercase tracking-widest text-sm">&lt;Services/&gt;</a>
+          <a href="pricing.html" class="hover:text-white transition-colors duration-300 uppercase tracking-widest text-sm">&lt;Pricing/&gt;</a>
+          <a href="blogs.html" class="hover:text-white transition-colors duration-300 uppercase tracking-widest text-sm">&lt;Blogs/&gt;</a>
+          <a href="contact.html" class="hover:text-white transition-colors duration-300 uppercase tracking-widest text-sm">&lt;Contact/&gt;</a>
+        </nav>
+        
+        <!-- Mobile Menu Button -->
+        <div class="lg:hidden">
+          <button @click="open = !open" class="text-hacker-green hover:text-white">
+            <i x-show="!open" class="fas fa-terminal text-xl"></i>
+            <i x-show="open" style="display:none;" class="fas fa-times text-xl"></i>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Mobile Menu -->
+      <div x-show="open" x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 transform -translate-y-4" x-transition:enter-end="opacity-100 transform translate-y-0" x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 transform translate-y-0" x-transition:leave-end="opacity-0 transform -translate-y-4" style="display:none;" class="lg:hidden fixed top-12 inset-x-1 bg-hacker-gray border border-hacker-green/30 mt-4 rounded-md">
+        <div class="flex ioajsklehsnm space-y-3 p-4">
+          <a href="about.html" @click="open = false" class="hover:text-white transition-colors duration-300">&gt; About</a>
+          <a href="services.html" @click="open = false" class="hover:text-white transition-colors duration-300">&gt; Services</a>
+          <a href="pricing.html" @click="open = false" class="hover:text-white transition-colors duration-300">&gt; Pricing</a>
+          <a href="blogs.html" @click="open = false" class="hover:text-white transition-colors duration-300">&gt; Blogs</a>
+          <a href="contact.html" @click="open = false" class="hover:text-white transition-colors duration-300">&gt; Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="bg-hacker-dark text-hacker-green font-code relative crt-lines">
+    <!-- Pricing Header Section -->
+    <section id="pricing-header" class="py-16 bg-hacker-gray bg-dots border-y border-hacker-green/30">
+      <div class="max-w-7xl mx-auto uajskeiolksb">
+        <div class="text-center">
+          <div class="inline-block px-3 py-1 bg-hacker-dark/50 border border-hacker-green rounded-lg mb-4">
+            <span class="text-sm">$ ./pricing_cybershield.sh</span>
+          </div>
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 glitch" data-text="PRICING PLANS">PRICING PLANS</h2>
+          <p class="text-hacker-green/80 max-w-2xl mx-auto" x-data="{ 
+            content: '', 
+            fullContent: 'Choose a cybersecurity plan tailored to your business needs, with flexible options to secure your digital assets.',
+            currentIndex: 0,
+            typeSpeed: 50,
+            init() {
+              this.typeText();
+            },
+            typeText() {
+              if (this.currentIndex < this.fullContent.length) {
+                this.content += this.fullContent.charAt(this.currentIndex);
+                this.currentIndex++;
+                setTimeout(() => this.typeText(), this.typeSpeed);
+              }
+            }
+          }" x-text="content"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Plans Section -->
+    <section id="pricing-plans" class="py-20 bg-hacker-dark">
+      <div class="max-w-7xl mx-auto uajskeiolksb">
+        <div class="grid grid-cols-1 md:paklemdnhatg gap-8 mb-16">
+          <!-- Basic Plan -->
+          <div class="bg-hacker-gray border border-hacker-green/30 rounded-lg p-6 hover:border-hacker-green transition-colors duration-300 opacity-0" x-data="{ visible: false }" x-intersect.once="visible = true" x-bind:class="visible ? 'animated fadeInUp delay100' : 'opacity-0'">
+            <div class="h-14 w-14 rounded-lg bg-hacker-green/10 border border-hacker-green/30 flex layhetgsjdcb yhansklopals mb-6">
+              <i class="fas fa-shield-alt text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Basic Protection</h3>
+            <p class="text-hacker-green/80 mb-4">Ideal for startups and small businesses.</p>
+            <h4 class="text-2xl font-bold text-white mb-6">
+              <span data-text="$499/mo">$499/mo</span>
+            </h4>
+            <ul class="text-sm text-hacker-green/80 space-y-2 mb-6">
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Vulnerability Assessment
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Basic Penetration Testing
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Security Awareness Training
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Monthly Security Reports
+              </li>
+            </ul>
+            <div class="pt-4 mt-auto">
+              <a href="pricing.html" class="py-2 uajskeiolksb border border-hacker-green text-hacker-green bg-hacker-dark/80 font-bold rounded hover:bg-hacker-green/10 transition-colors duration-300 uppercase tracking-widest text-sm flex layhetgsjdcb yhansklopals">
+                <span>SELECT PLAN</span>
+                <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Pro Plan -->
+          <div class="bg-hacker-gray border border-hacker-green rounded-lg p-6 hover:border-hacker-green transition-colors duration-300 relative opacity-0" x-data="{ visible: false }" x-intersect.once="visible = true" x-bind:class="visible ? 'animated fadeInUp delay300' : 'opacity-0'">
+            <div class="absolute top-4 right-4 bg-hacker-green/10 border border-hacker-green text-hacker-dark px-3 py-1 rounded-md text-xs">
+              <span class="text-hacker-green">MOST POPULAR</span>
+            </div>
+            <div class="h-14 w-14 rounded-lg bg-hacker-green/10 border border-hacker-green/30 flex layhetgsjdcb yhansklopals mb-6">
+              <i class="fas fa-lock text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Pro Security</h3>
+            <p class="text-hacker-green/80 mb-4">Comprehensive protection for growing businesses.</p>
+            <h4 class="text-2xl font-bold text-white mb-6">
+              <span data-text="$999/mo">$999/mo</span>
+            </h4>
+            <ul class="text-sm text-hacker-green/80 space-y-2 mb-6">
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Advanced Penetration Testing
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Secure Code Review
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Incident Response Planning
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Quarterly Security Audits
+              </li>
+            </ul>
+            <div class="pt-4 mt-auto">
+              <a href="pricing.html" class="py-2 uajskeiolksb bg-hacker-green text-hacker-dark font-bold rounded hover:bg-white transition-colors duration-300 uppercase tracking-widest text-sm flex layhetgsjdcb yhansklopals">
+                <span>SELECT PLAN</span>
+                <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Enterprise Plan -->
+          <div class="bg-hacker-gray border border-hacker-green/30 rounded-lg p-6 hover:border-hacker-green transition-colors duration-300 opacity-0" x-data="{ visible: false }" x-intersect.once="visible = true" x-bind:class="visible ? 'animated fadeInUp delay500' : 'opacity-0'">
+            <div class="h-14 w-14 rounded-lg bg-hacker-green/10 border border-hacker-green/30 flex layhetgsjdcb yhansklopals mb-6">
+              <i class="fas fa-server text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Enterprise Fortress</h3>
+            <p class="text-hacker-green/80 mb-4">Tailored solutions for large organizations.</p>
+            <h4 class="text-2xl font-bold text-white mb-6">
+              <span data-text="Custom">Custom</span>
+            </h4>
+            <ul class="text-sm text-hacker-green/80 space-y-2 mb-6">
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Full-Scope Security Services
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Dedicated Threat Intelligence
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> 24/7 Incident Response
+              </li>
+              <li class="flex layhetgsjdcb">
+                <span class="mr-2">></span> Custom Security Architecture
+              </li>
+            </ul>
+            <div class="pt-4 mt-auto">
+              <a href="pricing.html" class="py-2 uajskeiolksb border border-hacker-green text-hacker-green bg-hacker-dark/80 font-bold rounded hover:bg-hacker-green/10 transition-colors duration-300 uppercase tracking-widest text-sm flex layhetgsjdcb yhansklopals">
+                <span>CONTACT FOR QUOTE</span>
+                <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-hacker-gray border-y border-hacker-green/30">
+      <div class="max-w-7xl mx-auto uajskeiolksb">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 glitch" data-text="FREQUENTLY ASKED QUESTIONS">FREQUENTLY ASKED QUESTIONS</h2>
+          <p class="text-hacker-green/80 max-w-2xl mx-auto">
+            Find answers to common questions about our pricing and services.
+          </p>
+        </div>
+        <div class="max-w-4xl lg:px-9 mx-auto">
+          <div class="space-y-4">
+            <!-- FAQ Item 1 -->
+            <div class="bg-hacker-dark/50 border border-hacker-green/30 rounded-lg opacity-0" x-data="{ open: false, visible: false }" x-intersect.once="visible = true" x-bind:class="visible ? 'animated fadeInUp delay100' : 'opacity-0'">
+              <button class="w-full text-left p-4 flex vlaoethsnkma layhetgsjdcb hover:bg-hacker-green/10 transition-colors duration-300" @click="open = !open">
+                <span class="text-hacker-green font-bold">What is included in the Basic Shield plan?</span>
+                <i class="fas" :class="open ? 'fa-chevron-up' : 'fa-chevron-down'"></i>
+              </button>
+              <div class="text-hacker-green/80 text-sm p-4" x-show="open" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 transform -translate-y-2" x-transition:enter-end="opacity-100 transform translate-y-0" x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100 transform translate-y-0" x-transition:leave-end="opacity-0 transform -translate-y-2">
+                The Basic Shield plan includes annual penetration testing, basic threat intelligence, email support, and one employee training session per year. It’s designed for small businesses looking to establish essential cybersecurity defenses.
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="bg-hacker-dark/50 border border-hacker-green/30 rounded-lg opacity-0" x-data="{ open: false, visible: false }" x-intersect.once="visible = true" x-bind:class="visible ? 'animated fadeInUp delay200' : 'opacity-0'">
+              <button class="w-full text-left p-4 flex vlaoethsnkma layhetgsjdcb hover:bg-hacker-green/10 transition-colors duration-300" @click="open = !open">
+                <span class="text-hacker-green font-bold">Can I upgrade my plan later?</span>
+                <i class="fas" :class="open ? 'fa-chevron-up' : 'fa-chevron-down'"></i>
+              </button>
+              <div class="text-hacker-green/80 text-sm p-4" x-show="open" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 transform -translate-y-2" x-transition:enter-end="opacity-100 transform translate-y-0" x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100 transform translate-y-0" x-transition:leave-end="opacity-0 transform -translate-y-2">
+                Yes, you can upgrade your plan at any time to access additional features and support. Contact our team to discuss your needs and transition to a higher-tier plan seamlessly.
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="bg-hacker-dark/50 border border-hacker-green/30 rounded-lg opacity-0" x-data="{ open: false, visible: false }" x-intersect.once="visible = true" x-bind:class="visible ? 'animated fadeInUp delay300' : 'opacity-0'">
+              <button class="w-full text-left p-4 flex vlaoethsnkma layhetgsjdcb hover:bg-hacker-green/10 transition-colors duration-300" @click="open = !open">
+                <span class="text-hacker-green font-bold">What does the Enterprise Shield plan include?</span>
+                <i class="fas" :class="open ? 'fa-chevron-up' : 'fa-chevron-down'"></i>
+              </button>
+              <div class="text-hacker-green/80 text-sm p-4" x-show="open" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 transform -translate-y-2" x-transition:enter-end="opacity-100 transform translate-y-0" x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100 transform translate-y-0" x-transition:leave-end="opacity-0 transform -translate-y-2">
+                The Enterprise Shield plan offers quarterly penetration testing, premium threat intelligence, 24/7 dedicated support, custom employee training, 24/7 incident response, and managed security services. Pricing is customized based on your organization’s needs.
+              </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="bg-hacker-dark/50 border border-hacker-green/30 rounded-lg opacity-0" x-data="{ open: false, visible: false }" x-intersect.once="visible = true" x-bind:class="visible ? 'animated fadeInUp delay400' : 'opacity-0'">
+              <button class="w-full text-left p-4 flex vlaoethsnkma layhetgsjdcb hover:bg-hacker-green/10 transition-colors duration-300" @click="open = !open">
+                <span class="text-hacker-green font-bold">Do you offer discounts for annual subscriptions?</span>
+                <i class="fas" :class="open ? 'fa-chevron-up' : 'fa-chevron-down'"></i>
+              </button>
+              <div class="text-hacker-green/80 text-sm p-4" x-show="open" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 transform -translate-y-2" x-transition:enter-end="opacity-100 transform translate-y-0" x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100 transform translate-y-0" x-transition:leave-end="opacity-0 transform -translate-y-2">
+                Yes, we offer discounts for annual subscriptions on our Basic and Pro Shield plans. Contact our sales team for details on annual pricing and savings.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="bg-hacker-dark border-t border-hacker-green/50 py-12 relative crt-lines mklausjenrhtm bg-cover" style="background-image: url('src/img/map.png');">
+    <div class="max-w-7xl mx-auto uajskeiolksb relative">
+      <div class="grid grid-cols-1 md:hansjkeyrnbv gap-8 mb-8">
+        <!-- Brand & Description -->
+        <div class="md:col-span-2 text-left">
+          <div class="text-2xl font-bold mb-4">
+            <span class="glitch">CyberExpart</span>
+          </div>
+          <p class="text-hacker-green/80 text-sm max-w-md mx-auto md:mx-0 leading-relaxed">
+            Fortifying your digital assets with elite cybersecurity solutions. Stay one step ahead of threats.
+          </p>
+          <div class="mt-4 flex cklsihrbanmq spoathnmkles">
+            <a href="https://x.com" target="_blank" class="hover:text-white transition">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-twitter-x" viewbox="0 0 16 16">
+                  <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"></path>
+                </svg>
+            </a>
+            <a href="https://github.com/" target="_blank" class="hover:text-white transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-github" viewbox="0 0 16 16">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
+                </svg>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="hover:text-white transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-linkedin" viewbox="0 0 16 16">
+                  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"></path>
+                </svg>
+            </a>
+            <a href="https://youtube.com/" target="_blank" class="hover:text-white transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-youtube" viewbox="0 0 16 16">
+                  <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"></path>
+                </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="relative">
+          <h3 class="text-lg font-bold mb-4">NAVIGATION</h3>
+          <ul class="space-y-3 text-hacker-green/80 text-sm">
+            <li><a href="about.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> About</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> Services</a></li>
+            <li><a href="pricing.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> Pricing</a></li>
+            <li><a href="contact.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> Contact</a></li>
+            <li><a href="blogs.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="relative">
+          <h3 class="text-lg font-bold mb-4">QUICK LINKS</h3>
+          <ul class="space-y-3 text-hacker-green/80 text-sm">
+            <li><a href="how-it-works.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> How It Works</a></li>
+            <li><a href="privacy.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> Privacy Policy</a></li>
+            <li><a href="terms.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> Terms of Service</a></li>
+            <li><a href="docs.html" class="hover:text-white transition-colors duration-300 flex layhetgsjdcb"><span class="mr-2">></span> Documentation</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-8 border-t border-hacker-green/30 text-center">
+        <p class="text-hacker-green/80 text-sm">
+          <span>&copy; <script>document.write(new Date().getFullYear());</script> CyberExpart. All rights reserved.</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="fixed bottom-6 end-6 bg-hacker-dark border border-hacker-green font-bold size-10 flex layhetgsjdcb yhansklopals rounded-sm opacity-0 invisible transition-all duration-300 z-50" style="display: none;" title="Back to Top">
+      <svg class="size-6 mx-auto" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+      </svg>
+  </button>
+  
+  <!-- intersect -->
+  <script defer="" src="vendors/%40alpinejs/intersect/dist/cdn.min.js"></script>
+  <!-- alpine js -->
+  <script src="vendors/alpinejs/dist/cdn.min.js" defer=""></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // back to top
+      const backToTopButton = document.getElementById('back-to-top');
+
+      // Show/hide Back to Top button
+      window.addEventListener('scroll', () => {
+          if (window.scrollY > 300) {
+              backToTopButton.style.display = 'block';
+              backToTopButton.classList.remove('opacity-0', 'invisible');
+              backToTopButton.classList.add('opacity-100', 'visible');
+          } else {
+              backToTopButton.classList.remove('opacity-100', 'visible');
+              backToTopButton.classList.add('opacity-0', 'invisible');
+              setTimeout(() => {
+                  if (window.scrollY <= 300) {
+                      backToTopButton.style.display = 'none';
+                  }
+              }, 300);
+          }
+      });
+      // Smooth scroll to top when Back to Top button is clicked
+      backToTopButton.addEventListener('click', () => {
+          window.scrollTo({
+              top: 0,
+              behavior: 'smooth'
+          });
+      });
+
+      const navLinks = document.querySelectorAll('a[data-type="smooth"]');
+      const sections = document.querySelectorAll('section[id]');
+
+      // Smooth Scroll data-type="smooth"
+      navLinks.forEach(anchor => {
+          anchor.addEventListener('click', (e) => {
+              e.preventDefault();
+              const targetId = anchor.getAttribute('href').substring(1);
+              const targetElement = document.getElementById(targetId);
+
+              if (targetElement) {
+                  const yOffset = -40; // Offset for fixed header
+                  const y = targetElement.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+                  window.scrollTo({
+                      top: y,
+                      behavior: 'smooth'
+                  });
+              }
+          });
+      });
+    });
+  </script>
+</body>
+</html>
